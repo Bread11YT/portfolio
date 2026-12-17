@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="38" viewBox="0 0 116 38" role="img" aria-label="Моды (3)">
+  <rect x=".75" y=".75" width="114.5" height="36.5" rx="9" fill="#132a1e" stroke="#3ddc84" stroke-width="1.5"/>
+  <rect x="10" y="35" width="96" height="3" rx="1.5" fill="#3ddc84"/>
+  <path d="M13 14h4a1.8 1.8 0 0 1 3.6 0H24v4a1.8 1.8 0 0 1 0 3.6V25H13v-3.4a1.8 1.8 0 0 0 0-3.6V14z" fill="none" stroke="#3ddc84" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="32" y="23" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13" font-weight="700" fill="#3ddc84">Моды</text>
+  <rect x="86" y="10" width="20" height="18" rx="9" fill="#3ddc84"/>
+  <text x="96" y="22.5" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="11" font-weight="700" fill="#0d1117">3</text>
+</svg>

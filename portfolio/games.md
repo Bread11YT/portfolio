@@ -10,12 +10,12 @@
 
 <div align="center">
 
-<a href="../README.md#portfolio"><img src="../assets/portfolio/tab-all.svg" alt="Все (27)" /></a>
+<a href="../README.md#portfolio"><img src="../assets/portfolio/tab-all.svg" alt="Все (30)" /></a>
 <a href="games.md"><img src="../assets/portfolio/tab-games-active.svg" alt="Игры (8)" /></a>
 <a href="telegram.md"><img src="../assets/portfolio/tab-telegram.svg" alt="Telegram (4)" /></a>
 <a href="mods.md"><img src="../assets/portfolio/tab-mods.svg" alt="Моды (3)" /></a>
-<a href="tools.md"><img src="../assets/portfolio/tab-tools.svg" alt="Утилиты (6)" /></a>
-<a href="web-study.md"><img src="../assets/portfolio/tab-web-study.svg" alt="Сайты и Учёба (6)" /></a>
+<a href="tools.md"><img src="../assets/portfolio/tab-tools.svg" alt="Утилиты (7)" /></a>
+<a href="web-study.md"><img src="../assets/portfolio/tab-web-study.svg" alt="Сайты и Учёба (8)" /></a>
 
 </div>
 
@@ -43,6 +43,6 @@
 
 <div align="center">
 
-**[ ← Вернуться ко всем 27 проектам ](../README.md#portfolio)** &nbsp;·&nbsp; **[ Профиль GitHub ](https://github.com/Bread11YT)**
+**[ ← Вернуться ко всем 30 проектам ](../README.md#portfolio)** &nbsp;·&nbsp; **[ Профиль GitHub ](https://github.com/Bread11YT)**
 
 </div>

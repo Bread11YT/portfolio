@@ -24,7 +24,7 @@ const CATEGORIES = [
     emoji: '📋',
     label: 'Все',
     title: 'Все проекты',
-    subtitle: 'Полный каталог из 27 открытых репозиториев Bread11YT',
+    subtitle: 'Полный каталог открытых репозиториев Bread11YT',
     width: 112,
     file: '../README.md#portfolio',
     rootHref: '#portfolio',
@@ -302,7 +302,21 @@ const PROJECTS = [
     links: [],
   },
 
-  // 🛠️ Приложения и утилиты (6)
+  // 🛠️ Приложения и утилиты (7)
+  {
+    name: 'Roxy',
+    title: 'Roxy — 2D-помощник для рабочего стола',
+    category: 'tools',
+    language: 'Python',
+    stars: 2,
+    featured: true,
+    status: 'Десктоп-приложение',
+    description:
+      'Живой 2D-персонаж в стиле Neo Patisserie поверх окон Windows (60 FPS): слежение за курсором, физика хвостиков, эмоции, таймеры/напоминания и заметки в трее.',
+    highlights: ['Python + PySide6', '60 FPS 2D-риг', 'Таймеры и заметки'],
+    url: 'https://github.com/Bread11YT/Roxy',
+    links: [],
+  },
   {
     name: 'biznotes-start',
     title: 'Biznotes',
@@ -387,7 +401,35 @@ const PROJECTS = [
     links: [],
   },
 
-  // 🌐 Сайты, учёба, профиль и архив (6)
+  // 🌐 Сайты, учёба, профиль и архив (8)
+  {
+    name: 'gym-site',
+    title: 'DEMO — Сайт тренажёрного зала',
+    category: 'web-study',
+    language: 'JavaScript',
+    stars: 1,
+    featured: true,
+    status: 'GitHub Pages',
+    description:
+      'Адаптивный сайт атлетического клуба в эстетике Obsidian Industrial Luxury: расписание тренировок, калькулятор 1ПМ/КБЖУ, корзина с промокодами и bento-галерея.',
+    highlights: ['Vanilla JS + CSS', 'Калькулятор 1ПМ/КБЖУ', 'GitHub Pages'],
+    url: 'https://github.com/Bread11YT/gym-site',
+    links: [{ label: 'Открыть сайт', url: 'https://bread11yt.github.io/gym-site/' }],
+  },
+  {
+    name: 'portfolio',
+    title: 'Портфолио проектов (этот репозиторий)',
+    category: 'web-study',
+    language: 'JavaScript',
+    stars: 1,
+    featured: false,
+    status: 'Актуально',
+    description:
+      'Отдельный репозиторий-навигатор по всем проектам Bread11YT: SVG-вкладки в README, отдельные страницы категорий, автогенератор на Node.js и интерактивная веб-версия.',
+    highlights: ['SVG-вкладки', 'Автогенератор Node.js', 'Веб-версия docs/'],
+    url: 'https://github.com/Bread11YT/portfolio',
+    links: [],
+  },
   {
     name: 'BREAD11YT',
     title: 'GitHub-профиль и авто-статистика',
@@ -768,7 +810,7 @@ ${formatProjectTable(list, false)}
 
 <div align="center">
 
-**[ ← Вернуться ко всем 27 проектам ](../README.md#portfolio)** &nbsp;·&nbsp; **[ Профиль GitHub ](https://github.com/Bread11YT)**
+**[ ← Вернуться ко всем ${PROJECTS.length} проектам ](../README.md#portfolio)** &nbsp;·&nbsp; **[ Профиль GitHub ](https://github.com/Bread11YT)**
 
 </div>
 `;
@@ -894,12 +936,12 @@ function renderDocsHtml() {
         <img class="avatar" src="https://avatars.githubusercontent.com/u/342219416?v=4" alt="Bread11YT" />
         <div>
           <h1>Bread11YT — Портфолио</h1>
-          <p>Учусь, пробую, ломаю и чиню 🕹️ · Все 27 репозиториев с навигацией и вкладками</p>
+          <p>Учусь, пробую, ломаю и чиню 🕹️ · Все ${PROJECTS.length} репозиториев с навигацией и вкладками</p>
         </div>
       </div>
       <div class="stats-row">
-        <div class="stat-pill"><strong id="stat-repos">27</strong><span>Проектов</span></div>
-        <div class="stat-pill"><strong id="stat-stars">85</strong><span>Звёзд</span></div>
+        <div class="stat-pill"><strong id="stat-repos">${PROJECTS.length}</strong><span>Проектов</span></div>
+        <div class="stat-pill"><strong id="stat-stars">${PROJECTS.reduce((s, p) => s + p.stars, 0)}</strong><span>Звёзд</span></div>
         <div class="stat-pill"><strong>5</strong><span>Категорий</span></div>
       </div>
     </header>

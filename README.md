@@ -11,27 +11,26 @@
 
 <div align="center">
 
-<a href="#portfolio"><img src="assets/portfolio/tab-all-active.svg" alt="Все (30)" /></a>
-<a href="portfolio/games.md"><img src="assets/portfolio/tab-games.svg" alt="Игры (8)" /></a>
-<a href="portfolio/telegram.md"><img src="assets/portfolio/tab-telegram.svg" alt="Telegram (4)" /></a>
-<a href="portfolio/mods.md"><img src="assets/portfolio/tab-mods.svg" alt="Моды (3)" /></a>
-<a href="portfolio/tools.md"><img src="assets/portfolio/tab-tools.svg" alt="Утилиты (7)" /></a>
-<a href="portfolio/web-study.md"><img src="assets/portfolio/tab-web-study.svg" alt="Сайты и Учёба (8)" /></a>
+<a href="#portfolio"><img src="assets/portfolio/tab-all-active.svg" alt="Все (16)" /></a>
+<a href="portfolio/games.md"><img src="assets/portfolio/tab-games.svg" alt="Игры (5)" /></a>
+<a href="portfolio/telegram.md"><img src="assets/portfolio/tab-telegram.svg" alt="Telegram (1)" /></a>
+<a href="portfolio/mods.md"><img src="assets/portfolio/tab-mods.svg" alt="Моды (2)" /></a>
+<a href="portfolio/tools.md"><img src="assets/portfolio/tab-tools.svg" alt="Утилиты (5)" /></a>
+<a href="portfolio/web-study.md"><img src="assets/portfolio/tab-web-study.svg" alt="Сайты и Учёба (3)" /></a>
 
 </div>
 
 <div align="center">
 
 <sub>**Навигация:** верхние кнопки открывают отдельную вкладку категории, а ссылки ниже переходят к нужному разделу прямо в этом README 👇</sub><br/>
-[⭐ Избранное](#featured) &nbsp;·&nbsp; [🎮 Игры (8)](#games) &nbsp;·&nbsp; [📱 Telegram (4)](#telegram) &nbsp;·&nbsp; [🧩 Моды (3)](#mods) &nbsp;·&nbsp; [🛠️ Утилиты (7)](#tools) &nbsp;·&nbsp; [🌐 Сайты и Учёба (8)](#web-study) &nbsp;·&nbsp; [📑 Все 30 списком](#all-table)
+[⭐ Избранное](#featured) &nbsp;·&nbsp; [🎮 Игры (5)](#games) &nbsp;·&nbsp; [📱 Telegram (1)](#telegram) &nbsp;·&nbsp; [🧩 Моды (2)](#mods) &nbsp;·&nbsp; [🛠️ Утилиты (5)](#tools) &nbsp;·&nbsp; [🌐 Сайты и Учёба (3)](#web-study) &nbsp;·&nbsp; [📑 Все 16 списком](#all-table)
 
 <br/><br/>
 
 [![GitHub Profile](https://img.shields.io/badge/GitHub-Bread11YT-3ddc84?style=for-the-badge&logo=github&logoColor=0d1117)](https://github.com/Bread11YT)
 [![Genome Arena](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/custom/genome-arena.svg)](https://t.me/genomebreadbot/arena?startapp=ref_1695921199)
 [![Tier List](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/custom/tier-list.svg)](https://github.com/Bread11YT/Tier-List-app)
-[![Minecraft Mods](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/custom/minecraft-mods.svg)](https://github.com/Bread11YT/my-mods-for-minecraft)
-[![Badges](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/custom/badges.svg)](https://bread11yt.github.io/badges-English/)
+[![Badges](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/custom/badges.svg)](https://bread11yt.github.io/badges/)
 
 </div>
 
@@ -106,11 +105,11 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Bread11YT/badges"><b>🛠️ Бейджи для README (RU)</b></a>
+      <a href="https://github.com/Bread11YT/badges"><b>🛠️ Бейджи для README</b></a>
       &nbsp;<code>HTML</code> &nbsp;⭐ <b>4</b><br/>
       <sub>287 готовых SVG-бейджей для GitHub README в едином стиле: с логотипом технологии или с монограммой из двух букв. Копирование кода в 1 клик.</sub><br/><br/>
       <sub><code>287 SVG-бейджей</code> <code>Без shields.io</code> <code>GitHub Pages галерея</code></sub><br/><br/>
-      <a href="https://github.com/Bread11YT/badges"><b>Репозиторий</b></a> • <a href="https://bread11yt.github.io/badges/"><b>Открыть галерею ↗</b></a>
+      <a href="https://github.com/Bread11YT/badges"><b>Репозиторий</b></a> • <a href="https://bread11yt.github.io/badges/"><b>Открыть галерею ↗</b></a> • <a href="https://bread11yt.github.io/badges-English/"><b>EN-версия ↗</b></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Bread11YT/gym-site"><b>🌐 DEMO — Сайт тренажёрного зала</b></a>
@@ -127,7 +126,7 @@
 <a id="games"></a>
 
 <details open>
-<summary><b>🎮 Игры (Браузер, ПК, Android) (8)</b> — <sub>Tower Defense, рогалики, стратегии и мобильные сборки</sub></summary>
+<summary><b>🎮 Игры (Браузер, ПК, Android) (5)</b> — <sub>Tower Defense, рогалики, стратегии и мобильные сборки</sub></summary>
 
 <br/>
 
@@ -139,10 +138,7 @@
 | **[Бесконечный тракт — Tower Defense](https://github.com/Bread11YT/Endless)**<br><sub>`Endless`</sub> | `HTML` | Готов к игре | 4 | Бесконечная браузерная tower defense с гача-дропом башен и редактором карты. Вся графика (Canvas + SVG) и логика в одном HTML-файле.<br><sub>`Один HTML-файл` `Гача-дроп башен` `Редактор карты и TMA`</sub> | [GitHub](https://github.com/Bread11YT/Endless) |
 | **[Оплот](https://github.com/Bread11YT/A-powerful-army)**<br><sub>`A-powerful-army`</sub> | `HTML` | Демо в TG | 3 | Средневековый градостроительный симулятор с обороной от волн орков и рейдами на чужие поселения. Работает в браузере и Telegram.<br><sub>`Градостроительство + TD` `Штурм чужих городов` `Один index.html`</sub> | [GitHub](https://github.com/Bread11YT/A-powerful-army) · [Демо в Telegram](https://t.me/Apowerfularmybot) |
 | **[Светлячок (v0.5)](https://github.com/Bread11YT/roglike-svet)**<br><sub>`roglike-svet`</sub> | `HTML` | Сборка v0.5 | 3 | Играбельная рогалик-сборка «Светлячок» целиком в одном автономном HTML-файле.<br><sub>`Roguelike` `Однофайловый билд`</sub> | [GitHub](https://github.com/Bread11YT/roglike-svet) |
-| **[Нервы и органы (Godot 4)](https://github.com/Bread11YT/BIOTOWERAPP)**<br><sub>`BIOTOWERAPP`</sub> | `GDScript` | Движок Godot | 3 | Полноценный проект игры «Нервы и органы» на Godot 4 (GL Compatibility): сцены, скрипты автозагрузки GameData и SoundFX.<br><sub>`Godot 4.7` `Собственный звук и данные`</sub> | [GitHub](https://github.com/Bread11YT/BIOTOWERAPP) |
-| **[Нервы и органы (Web)](https://github.com/Bread11YT/biotower)**<br><sub>`biotower`</sub> | `HTML` | Веб-билд | 3 | Браузерная версия игры «Нервы и органы» в одном файле index.html.<br><sub>`Один index.html` `Био-тематика`</sub> | [GitHub](https://github.com/Bread11YT/biotower) |
-| **[Bastion (Android)](https://github.com/Bread11YT/bastion-game)**<br><sub>`bastion-game`</sub> | `Android APK` | APK-билд | 3 | Мобильная игра Bastion для Android с готовым установочным пакетом Bastion.apk в репозитории.<br><sub>`Android` `Готовый Bastion.apk`</sub> | [GitHub](https://github.com/Bread11YT/bastion-game) |
-| **[Cell Defense (Android)](https://github.com/Bread11YT/cell-defense-android)**<br><sub>`cell-defense-android`</sub> | `Android APK` | APK v0.1 | 3 | Мобильная игра в жанре defense для Android (в репозитории сборка cell-defense-androidv0.1.apk).<br><sub>`Android` `Tower / Cell Defense`</sub> | [GitHub](https://github.com/Bread11YT/cell-defense-android) |
+| **[Нервы и органы (Godot 4)](https://github.com/Bread11YT/BIOTOWERAPP)**<br><sub>`BIOTOWERAPP`</sub> | `GDScript` | Движок Godot | 3 | Полноценный проект игры «Нервы и органы» на Godot 4 (GL Compatibility): сцены, скрипты автозагрузки GameData и SoundFX.<br><sub>`Godot 4.7` `Собственный звук и данные`</sub> | [GitHub](https://github.com/Bread11YT/BIOTOWERAPP) · [Web-версия](https://github.com/Bread11YT/biotower) |
 
 </details>
 
@@ -151,7 +147,7 @@
 <a id="telegram"></a>
 
 <details open>
-<summary><b>📱 Telegram Mini Apps и боты (4)</b> — <sub>Игры, мини-приложения и ассеты для Telegram</sub></summary>
+<summary><b>📱 Telegram Mini Apps (1)</b> — <sub>Игры и мини-приложения для Telegram</sub></summary>
 
 <br/>
 
@@ -160,9 +156,6 @@
 | Проект | Стек | Статус | ⭐ | Описание | Ссылки |
 |---|---|---|:---:|---|---|
 | **[Геномная арена](https://github.com/Bread11YT/genome-arena-forTG)**<br><sub>`genome-arena-forTG`</sub> | `HTML` | Запущено | 6 | Пошаговая игра про мутантов в Telegram: скрещивай бойцов, собирай команду из трёх, побеждай боссов и друзей. Бэкенд на Cloudflare Workers + D1.<br><sub>`Telegram Mini App` `Cloudflare Workers + D1` `PvP и боссы`</sub> | [GitHub](https://github.com/Bread11YT/genome-arena-forTG) · [Играть в Telegram](https://t.me/genomebreadbot/arena) |
-| **[Spire: башни и артефакты](https://github.com/Bread11YT/towers-and-artifacts.tg)**<br><sub>`towers-and-artifacts.tg`</sub> | `HTML` | В разработке | 3 | Telegram Mini App игра «Spire: башни и артефакты» — совместный проект в одном index.html.<br><sub>`Telegram Mini App` `Соавторство`</sub> | [GitHub](https://github.com/Bread11YT/towers-and-artifacts.tg) |
-| **[Бесконечный завод](https://github.com/Bread11YT/Zavod.tg)**<br><sub>`Zavod.tg`</sub> | `HTML` | Прототип | 3 | Telegram Mini App игра «Бесконечный завод» в одном HTML-файле.<br><sub>`Telegram Mini App` `Тайкун / Кликер`</sub> | [GitHub](https://github.com/Bread11YT/Zavod.tg) |
-| **[Casino GIFs](https://github.com/Bread11YT/casino-gifs)**<br><sub>`casino-gifs`</sub> | `GIF / Assets` | Ассеты | 3 | Набор GIF-анимаций рулетки (spin.gif, red.gif, black.gif, green.gif) для Telegram-ботов и игровых интерфейсов.<br><sub>`4 GIF-анимации` `Готово для ботов`</sub> | [GitHub](https://github.com/Bread11YT/casino-gifs) |
 
 </details>
 
@@ -171,7 +164,7 @@
 <a id="mods"></a>
 
 <details open>
-<summary><b>🧩 Моды для игр (3)</b> — <sub>Brotato (Godot ModLoader), Minecraft и Roblox Studio</sub></summary>
+<summary><b>🧩 Моды для игр (2)</b> — <sub>Brotato (Godot ModLoader) и Roblox Studio</sub></summary>
 
 <br/>
 
@@ -181,7 +174,6 @@
 |---|---|---|:---:|---|---|
 | **[Mods for Brotato](https://github.com/Bread11YT/Mods-for-Brotato)**<br><sub>`Mods-for-Brotato`</sub> | `GDScript` | Steam Workshop | 1 | Коллекция модов для Brotato (BreadPack, Bread Crust и др.): новые персонажи, предметы, оружие, переводы RU/EN и скрипты сборки под Godot ModLoader.<br><sub>`Godot ModLoader` `Переводы RU/EN` `Steam Workshop`</sub> | [GitHub](https://github.com/Bread11YT/Mods-for-Brotato) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3855740509) |
 | **[Tower Defense for Roblox](https://github.com/Bread11YT/tower-defense-for-roblox)**<br><sub>`tower-defense-for-roblox`</sub> | `Lua` | Скрипты | 3 | Модульная система Tower Defense для Roblox Studio: серверная логика волн и башен, клиентский HUD, магазин/хаб и кибер-освещение.<br><sub>`Roblox Lua` `Client / Server архитектура`</sub> | [GitHub](https://github.com/Bread11YT/tower-defense-for-roblox) |
-| **[My Mods for Minecraft](https://github.com/Bread11YT/my-mods-for-minecraft)**<br><sub>`my-mods-for-minecraft`</sub> | `Minecraft Mod` | Моды | 3 | Репозиторий с собственными модификациями для Minecraft (включая towerdefensemod).<br><sub>`Minecraft` `towerdefensemod`</sub> | [GitHub](https://github.com/Bread11YT/my-mods-for-minecraft) |
 
 </details>
 
@@ -190,7 +182,7 @@
 <a id="tools"></a>
 
 <details open>
-<summary><b>🛠️ Приложения и утилиты (7)</b> — <sub>Учёт для бизнеса, тир-листы, генераторы бейджей и инструменты</sub></summary>
+<summary><b>🛠️ Приложения и утилиты (5)</b> — <sub>Учёт для бизнеса, тир-листы, генераторы бейджей и инструменты</sub></summary>
 
 <br/>
 
@@ -201,10 +193,8 @@
 | **[Roxy — 2D-помощник для рабочего стола](https://github.com/Bread11YT/Roxy)**<br><sub>`Roxy`</sub> | `Python` | Десктоп-приложение | 2 | Живой 2D-персонаж в стиле Neo Patisserie поверх окон Windows (60 FPS): слежение за курсором, физика хвостиков, эмоции, таймеры/напоминания и заметки в трее.<br><sub>`Python + PySide6` `60 FPS 2D-риг` `Таймеры и заметки`</sub> | [GitHub](https://github.com/Bread11YT/Roxy) |
 | **[Biznotes](https://github.com/Bread11YT/biznotes-start)**<br><sub>`biznotes-start`</sub> | `Java` | Релиз / Активный | 1 | Учёт продаж, расходов, прибыли, рецептур и склада для малого бизнеса на чистой Java 21 без зависимостей: консоль, Swing GUI, встроенный веб-сайт и CSV/SQLite.<br><sub>`Java 21 без зависимостей` `Консоль + Swing + Web` `Склад и рецептуры`</sub> | [GitHub](https://github.com/Bread11YT/biznotes-start) |
 | **[Тир-лист (Web + Android)](https://github.com/Bread11YT/Tier-List-app)**<br><sub>`Tier-List-app`</sub> | `HTML` | Релиз + APK | 6 | Конструктор тир-листов для Android и браузера: перетаскивание карточек по рядам S–D, настройка цветов и рядов, загрузка своих картинок, локальное хранение.<br><sub>`Drag & Drop` `Браузер + Android APK` `Лицензия MIT`</sub> | [GitHub](https://github.com/Bread11YT/Tier-List-app) · [Скачать APK](https://github.com/Bread11YT/Tier-List-app/releases) |
-| **[Бейджи для README (RU)](https://github.com/Bread11YT/badges)**<br><sub>`badges`</sub> | `HTML` | Онлайн-галерея | 4 | 287 готовых SVG-бейджей для GitHub README в едином стиле: с логотипом технологии или с монограммой из двух букв. Копирование кода в 1 клик.<br><sub>`287 SVG-бейджей` `Без shields.io` `GitHub Pages галерея`</sub> | [GitHub](https://github.com/Bread11YT/badges) · [Открыть галерею](https://bread11yt.github.io/badges/) |
-| **[README Badges (EN)](https://github.com/Bread11YT/badges-English)**<br><sub>`badges-English`</sub> | `HTML` | Онлайн-галерея | 3 | Англоязычная версия коллекции и галереи из 287 SVG-бейджей для оформления README.<br><sub>`English version` `287 SVG-бейджей`</sub> | [GitHub](https://github.com/Bread11YT/badges-English) · [Open Gallery](https://bread11yt.github.io/badges-English/) |
+| **[Бейджи для README](https://github.com/Bread11YT/badges)**<br><sub>`badges`</sub> | `HTML` | Онлайн-галерея | 4 | 287 готовых SVG-бейджей для GitHub README в едином стиле: с логотипом технологии или с монограммой из двух букв. Копирование кода в 1 клик.<br><sub>`287 SVG-бейджей` `Без shields.io` `GitHub Pages галерея`</sub> | [GitHub](https://github.com/Bread11YT/badges) · [Открыть галерею](https://bread11yt.github.io/badges/) · [EN-версия](https://bread11yt.github.io/badges-English/) |
 | **[Календарь с заметками](https://github.com/Bread11YT/Calendari-GraV)**<br><sub>`Calendari-GraV`</sub> | `HTML` | Готов | 3 | Лёгкий локальный календарь с заметками в одном HTML-файле без сервера.<br><sub>`Один index.html` `Заметки по дням`</sub> | [GitHub](https://github.com/Bread11YT/Calendari-GraV) |
-| **[Огонёк](https://github.com/Bread11YT/ogonek)**<br><sub>`ogonek`</sub> | `HTML` | Веб-приложение | 3 | Минималистичное веб-приложение «Огонёк» с кастомной SVG-графикой пламени.<br><sub>`HTML + SVG анимация`</sub> | [GitHub](https://github.com/Bread11YT/ogonek) |
 
 </details>
 
@@ -213,7 +203,7 @@
 <a id="web-study"></a>
 
 <details open>
-<summary><b>🌐 Сайты, учёба, профиль и архив (8)</b> — <sub>Лендинги, институтские работы (ML/БД), профиль и ранние демки</sub></summary>
+<summary><b>🌐 Сайты и учёба (3)</b> — <sub>Веб-проекты, лендинги и институтские работы (ML/БД)</sub></summary>
 
 <br/>
 
@@ -222,13 +212,8 @@
 | Проект | Стек | Статус | ⭐ | Описание | Ссылки |
 |---|---|---|:---:|---|---|
 | **[DEMO — Сайт тренажёрного зала](https://github.com/Bread11YT/gym-site)**<br><sub>`gym-site`</sub> | `JavaScript` | GitHub Pages | 1 | Адаптивный сайт атлетического клуба в эстетике Obsidian Industrial Luxury: расписание тренировок, калькулятор 1ПМ/КБЖУ, корзина с промокодами и bento-галерея.<br><sub>`Vanilla JS + CSS` `Калькулятор 1ПМ/КБЖУ` `GitHub Pages`</sub> | [GitHub](https://github.com/Bread11YT/gym-site) · [Открыть сайт](https://bread11yt.github.io/gym-site/) |
-| **[Портфолио проектов (этот репозиторий)](https://github.com/Bread11YT/portfolio)**<br><sub>`portfolio`</sub> | `JavaScript` | Актуально | 1 | Отдельный репозиторий-навигатор по всем проектам Bread11YT: SVG-вкладки в README, отдельные страницы категорий, автогенератор на Node.js и интерактивная веб-версия.<br><sub>`SVG-вкладки` `Автогенератор Node.js` `Веб-версия docs/`</sub> | [GitHub](https://github.com/Bread11YT/portfolio) |
-| **[GitHub-профиль и авто-статистика](https://github.com/Bread11YT/BREAD11YT)**<br><sub>`BREAD11YT`</sub> | `Python` | Автообновление | 3 | Профильный репозиторий: кастомный баннер, SVG-заголовки, Python-генератор статистики через GitHub GraphQL API, GitHub Actions и это портфолио.<br><sub>`Python + GraphQL` `GitHub Actions` `SVG-карточки`</sub> | [GitHub](https://github.com/Bread11YT/BREAD11YT) |
 | **[Учебные материалы (3 семестр)](https://github.com/Bread11YT/Institute)**<br><sub>`Institute`</sub> | `Jupyter Notebook` | Учёба | 3 | Лабораторные и курсовые работы: Анализ данных, АИП, Базы данных (.dbml), Основы технологий ИИ (pandas, регрессия, ансамбли, SHAP/LIME, нейросети), ТСиСА.<br><sub>`Jupyter + ML` `SQL / DBML` `Анализ данных`</sub> | [GitHub](https://github.com/Bread11YT/Institute) |
 | **[Сайт фотографа (Чебоксары)](https://github.com/Bread11YT/ya_nastya16)**<br><sub>`ya_nastya16`</sub> | `HTML` | Продакшн | 3 | Сайт-портфолио фотографа («Анастасия — фотограф в Чебоксарах») с тематическими фотогалереями и Python-скриптами оптимизации изображений.<br><sub>`Фотогалереи` `optimize.py + make_list.py`</sub> | [GitHub](https://github.com/Bread11YT/ya_nastya16) |
-| **[Сайт фотографа (Dev-ветка)](https://github.com/Bread11YT/ya_nastya16dev)**<br><sub>`ya_nastya16dev`</sub> | `HTML` | Dev-стенд | 3 | Тестовый репозиторий для разработки и проверки обновлений сайта фотографа ya_nastya16.<br><sub>`Dev-среда`</sub> | [GitHub](https://github.com/Bread11YT/ya_nastya16dev) |
-| **[Разработка и прототипы](https://github.com/Bread11YT/razrabotka)**<br><sub>`razrabotka`</sub> | `HTML` | Песочница | 3 | Рабочая песочница: папка «Мини сюжета» и ранние демки/эксперименты на HTML и Rust.<br><sub>`HTML + Rust прототипы`</sub> | [GitHub](https://github.com/Bread11YT/razrabotka) |
-| **[Archive](https://github.com/Bread11YT/Archive)**<br><sub>`Archive`</sub> | `HTML` | Архив | 3 | Архив ранних разработок: демки, игры/приложения, Telegram-боты, моды для Minecraft, оформление репозиториев и сайты.<br><sub>`История ранних проектов`</sub> | [GitHub](https://github.com/Bread11YT/Archive) |
 
 </details>
 
@@ -237,7 +222,7 @@
 <a id="all-table"></a>
 
 <details>
-<summary><b>📑 Единая таблица всех 30 репозиториев (нажми, чтобы раскрыть)</b></summary>
+<summary><b>📑 Единая таблица всех 16 репозиториев (нажми, чтобы раскрыть)</b></summary>
 
 <br/>
 
@@ -247,32 +232,18 @@
 | **[Бесконечный тракт — Tower Defense](https://github.com/Bread11YT/Endless)**<br><sub>`Endless`</sub> | 🎮 Игры | `HTML` | 4 | Бесконечная браузерная tower defense с гача-дропом башен и редактором карты. Вся графика (Canvas + SVG) и логика в одном HTML-файле.<br><sub>`Один HTML-файл` `Гача-дроп башен` `Редактор карты и TMA`</sub> | [GitHub](https://github.com/Bread11YT/Endless) |
 | **[Оплот](https://github.com/Bread11YT/A-powerful-army)**<br><sub>`A-powerful-army`</sub> | 🎮 Игры | `HTML` | 3 | Средневековый градостроительный симулятор с обороной от волн орков и рейдами на чужие поселения. Работает в браузере и Telegram.<br><sub>`Градостроительство + TD` `Штурм чужих городов` `Один index.html`</sub> | [GitHub](https://github.com/Bread11YT/A-powerful-army) · [Демо в Telegram](https://t.me/Apowerfularmybot) |
 | **[Светлячок (v0.5)](https://github.com/Bread11YT/roglike-svet)**<br><sub>`roglike-svet`</sub> | 🎮 Игры | `HTML` | 3 | Играбельная рогалик-сборка «Светлячок» целиком в одном автономном HTML-файле.<br><sub>`Roguelike` `Однофайловый билд`</sub> | [GitHub](https://github.com/Bread11YT/roglike-svet) |
-| **[Нервы и органы (Godot 4)](https://github.com/Bread11YT/BIOTOWERAPP)**<br><sub>`BIOTOWERAPP`</sub> | 🎮 Игры | `GDScript` | 3 | Полноценный проект игры «Нервы и органы» на Godot 4 (GL Compatibility): сцены, скрипты автозагрузки GameData и SoundFX.<br><sub>`Godot 4.7` `Собственный звук и данные`</sub> | [GitHub](https://github.com/Bread11YT/BIOTOWERAPP) |
-| **[Нервы и органы (Web)](https://github.com/Bread11YT/biotower)**<br><sub>`biotower`</sub> | 🎮 Игры | `HTML` | 3 | Браузерная версия игры «Нервы и органы» в одном файле index.html.<br><sub>`Один index.html` `Био-тематика`</sub> | [GitHub](https://github.com/Bread11YT/biotower) |
-| **[Bastion (Android)](https://github.com/Bread11YT/bastion-game)**<br><sub>`bastion-game`</sub> | 🎮 Игры | `Android APK` | 3 | Мобильная игра Bastion для Android с готовым установочным пакетом Bastion.apk в репозитории.<br><sub>`Android` `Готовый Bastion.apk`</sub> | [GitHub](https://github.com/Bread11YT/bastion-game) |
-| **[Cell Defense (Android)](https://github.com/Bread11YT/cell-defense-android)**<br><sub>`cell-defense-android`</sub> | 🎮 Игры | `Android APK` | 3 | Мобильная игра в жанре defense для Android (в репозитории сборка cell-defense-androidv0.1.apk).<br><sub>`Android` `Tower / Cell Defense`</sub> | [GitHub](https://github.com/Bread11YT/cell-defense-android) |
+| **[Нервы и органы (Godot 4)](https://github.com/Bread11YT/BIOTOWERAPP)**<br><sub>`BIOTOWERAPP`</sub> | 🎮 Игры | `GDScript` | 3 | Полноценный проект игры «Нервы и органы» на Godot 4 (GL Compatibility): сцены, скрипты автозагрузки GameData и SoundFX.<br><sub>`Godot 4.7` `Собственный звук и данные`</sub> | [GitHub](https://github.com/Bread11YT/BIOTOWERAPP) · [Web-версия](https://github.com/Bread11YT/biotower) |
 | **[Геномная арена](https://github.com/Bread11YT/genome-arena-forTG)**<br><sub>`genome-arena-forTG`</sub> | 📱 Telegram | `HTML` | 6 | Пошаговая игра про мутантов в Telegram: скрещивай бойцов, собирай команду из трёх, побеждай боссов и друзей. Бэкенд на Cloudflare Workers + D1.<br><sub>`Telegram Mini App` `Cloudflare Workers + D1` `PvP и боссы`</sub> | [GitHub](https://github.com/Bread11YT/genome-arena-forTG) · [Играть в Telegram](https://t.me/genomebreadbot/arena) |
-| **[Spire: башни и артефакты](https://github.com/Bread11YT/towers-and-artifacts.tg)**<br><sub>`towers-and-artifacts.tg`</sub> | 📱 Telegram | `HTML` | 3 | Telegram Mini App игра «Spire: башни и артефакты» — совместный проект в одном index.html.<br><sub>`Telegram Mini App` `Соавторство`</sub> | [GitHub](https://github.com/Bread11YT/towers-and-artifacts.tg) |
-| **[Бесконечный завод](https://github.com/Bread11YT/Zavod.tg)**<br><sub>`Zavod.tg`</sub> | 📱 Telegram | `HTML` | 3 | Telegram Mini App игра «Бесконечный завод» в одном HTML-файле.<br><sub>`Telegram Mini App` `Тайкун / Кликер`</sub> | [GitHub](https://github.com/Bread11YT/Zavod.tg) |
-| **[Casino GIFs](https://github.com/Bread11YT/casino-gifs)**<br><sub>`casino-gifs`</sub> | 📱 Telegram | `GIF / Assets` | 3 | Набор GIF-анимаций рулетки (spin.gif, red.gif, black.gif, green.gif) для Telegram-ботов и игровых интерфейсов.<br><sub>`4 GIF-анимации` `Готово для ботов`</sub> | [GitHub](https://github.com/Bread11YT/casino-gifs) |
 | **[Mods for Brotato](https://github.com/Bread11YT/Mods-for-Brotato)**<br><sub>`Mods-for-Brotato`</sub> | 🧩 Моды | `GDScript` | 1 | Коллекция модов для Brotato (BreadPack, Bread Crust и др.): новые персонажи, предметы, оружие, переводы RU/EN и скрипты сборки под Godot ModLoader.<br><sub>`Godot ModLoader` `Переводы RU/EN` `Steam Workshop`</sub> | [GitHub](https://github.com/Bread11YT/Mods-for-Brotato) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3855740509) |
 | **[Tower Defense for Roblox](https://github.com/Bread11YT/tower-defense-for-roblox)**<br><sub>`tower-defense-for-roblox`</sub> | 🧩 Моды | `Lua` | 3 | Модульная система Tower Defense для Roblox Studio: серверная логика волн и башен, клиентский HUD, магазин/хаб и кибер-освещение.<br><sub>`Roblox Lua` `Client / Server архитектура`</sub> | [GitHub](https://github.com/Bread11YT/tower-defense-for-roblox) |
-| **[My Mods for Minecraft](https://github.com/Bread11YT/my-mods-for-minecraft)**<br><sub>`my-mods-for-minecraft`</sub> | 🧩 Моды | `Minecraft Mod` | 3 | Репозиторий с собственными модификациями для Minecraft (включая towerdefensemod).<br><sub>`Minecraft` `towerdefensemod`</sub> | [GitHub](https://github.com/Bread11YT/my-mods-for-minecraft) |
 | **[Roxy — 2D-помощник для рабочего стола](https://github.com/Bread11YT/Roxy)**<br><sub>`Roxy`</sub> | 🛠️ Утилиты | `Python` | 2 | Живой 2D-персонаж в стиле Neo Patisserie поверх окон Windows (60 FPS): слежение за курсором, физика хвостиков, эмоции, таймеры/напоминания и заметки в трее.<br><sub>`Python + PySide6` `60 FPS 2D-риг` `Таймеры и заметки`</sub> | [GitHub](https://github.com/Bread11YT/Roxy) |
 | **[Biznotes](https://github.com/Bread11YT/biznotes-start)**<br><sub>`biznotes-start`</sub> | 🛠️ Утилиты | `Java` | 1 | Учёт продаж, расходов, прибыли, рецептур и склада для малого бизнеса на чистой Java 21 без зависимостей: консоль, Swing GUI, встроенный веб-сайт и CSV/SQLite.<br><sub>`Java 21 без зависимостей` `Консоль + Swing + Web` `Склад и рецептуры`</sub> | [GitHub](https://github.com/Bread11YT/biznotes-start) |
 | **[Тир-лист (Web + Android)](https://github.com/Bread11YT/Tier-List-app)**<br><sub>`Tier-List-app`</sub> | 🛠️ Утилиты | `HTML` | 6 | Конструктор тир-листов для Android и браузера: перетаскивание карточек по рядам S–D, настройка цветов и рядов, загрузка своих картинок, локальное хранение.<br><sub>`Drag & Drop` `Браузер + Android APK` `Лицензия MIT`</sub> | [GitHub](https://github.com/Bread11YT/Tier-List-app) · [Скачать APK](https://github.com/Bread11YT/Tier-List-app/releases) |
-| **[Бейджи для README (RU)](https://github.com/Bread11YT/badges)**<br><sub>`badges`</sub> | 🛠️ Утилиты | `HTML` | 4 | 287 готовых SVG-бейджей для GitHub README в едином стиле: с логотипом технологии или с монограммой из двух букв. Копирование кода в 1 клик.<br><sub>`287 SVG-бейджей` `Без shields.io` `GitHub Pages галерея`</sub> | [GitHub](https://github.com/Bread11YT/badges) · [Открыть галерею](https://bread11yt.github.io/badges/) |
-| **[README Badges (EN)](https://github.com/Bread11YT/badges-English)**<br><sub>`badges-English`</sub> | 🛠️ Утилиты | `HTML` | 3 | Англоязычная версия коллекции и галереи из 287 SVG-бейджей для оформления README.<br><sub>`English version` `287 SVG-бейджей`</sub> | [GitHub](https://github.com/Bread11YT/badges-English) · [Open Gallery](https://bread11yt.github.io/badges-English/) |
+| **[Бейджи для README](https://github.com/Bread11YT/badges)**<br><sub>`badges`</sub> | 🛠️ Утилиты | `HTML` | 4 | 287 готовых SVG-бейджей для GitHub README в едином стиле: с логотипом технологии или с монограммой из двух букв. Копирование кода в 1 клик.<br><sub>`287 SVG-бейджей` `Без shields.io` `GitHub Pages галерея`</sub> | [GitHub](https://github.com/Bread11YT/badges) · [Открыть галерею](https://bread11yt.github.io/badges/) · [EN-версия](https://bread11yt.github.io/badges-English/) |
 | **[Календарь с заметками](https://github.com/Bread11YT/Calendari-GraV)**<br><sub>`Calendari-GraV`</sub> | 🛠️ Утилиты | `HTML` | 3 | Лёгкий локальный календарь с заметками в одном HTML-файле без сервера.<br><sub>`Один index.html` `Заметки по дням`</sub> | [GitHub](https://github.com/Bread11YT/Calendari-GraV) |
-| **[Огонёк](https://github.com/Bread11YT/ogonek)**<br><sub>`ogonek`</sub> | 🛠️ Утилиты | `HTML` | 3 | Минималистичное веб-приложение «Огонёк» с кастомной SVG-графикой пламени.<br><sub>`HTML + SVG анимация`</sub> | [GitHub](https://github.com/Bread11YT/ogonek) |
 | **[DEMO — Сайт тренажёрного зала](https://github.com/Bread11YT/gym-site)**<br><sub>`gym-site`</sub> | 🌐 Сайты и Учёба | `JavaScript` | 1 | Адаптивный сайт атлетического клуба в эстетике Obsidian Industrial Luxury: расписание тренировок, калькулятор 1ПМ/КБЖУ, корзина с промокодами и bento-галерея.<br><sub>`Vanilla JS + CSS` `Калькулятор 1ПМ/КБЖУ` `GitHub Pages`</sub> | [GitHub](https://github.com/Bread11YT/gym-site) · [Открыть сайт](https://bread11yt.github.io/gym-site/) |
-| **[Портфолио проектов (этот репозиторий)](https://github.com/Bread11YT/portfolio)**<br><sub>`portfolio`</sub> | 🌐 Сайты и Учёба | `JavaScript` | 1 | Отдельный репозиторий-навигатор по всем проектам Bread11YT: SVG-вкладки в README, отдельные страницы категорий, автогенератор на Node.js и интерактивная веб-версия.<br><sub>`SVG-вкладки` `Автогенератор Node.js` `Веб-версия docs/`</sub> | [GitHub](https://github.com/Bread11YT/portfolio) |
-| **[GitHub-профиль и авто-статистика](https://github.com/Bread11YT/BREAD11YT)**<br><sub>`BREAD11YT`</sub> | 🌐 Сайты и Учёба | `Python` | 3 | Профильный репозиторий: кастомный баннер, SVG-заголовки, Python-генератор статистики через GitHub GraphQL API, GitHub Actions и это портфолио.<br><sub>`Python + GraphQL` `GitHub Actions` `SVG-карточки`</sub> | [GitHub](https://github.com/Bread11YT/BREAD11YT) |
 | **[Учебные материалы (3 семестр)](https://github.com/Bread11YT/Institute)**<br><sub>`Institute`</sub> | 🌐 Сайты и Учёба | `Jupyter Notebook` | 3 | Лабораторные и курсовые работы: Анализ данных, АИП, Базы данных (.dbml), Основы технологий ИИ (pandas, регрессия, ансамбли, SHAP/LIME, нейросети), ТСиСА.<br><sub>`Jupyter + ML` `SQL / DBML` `Анализ данных`</sub> | [GitHub](https://github.com/Bread11YT/Institute) |
 | **[Сайт фотографа (Чебоксары)](https://github.com/Bread11YT/ya_nastya16)**<br><sub>`ya_nastya16`</sub> | 🌐 Сайты и Учёба | `HTML` | 3 | Сайт-портфолио фотографа («Анастасия — фотограф в Чебоксарах») с тематическими фотогалереями и Python-скриптами оптимизации изображений.<br><sub>`Фотогалереи` `optimize.py + make_list.py`</sub> | [GitHub](https://github.com/Bread11YT/ya_nastya16) |
-| **[Сайт фотографа (Dev-ветка)](https://github.com/Bread11YT/ya_nastya16dev)**<br><sub>`ya_nastya16dev`</sub> | 🌐 Сайты и Учёба | `HTML` | 3 | Тестовый репозиторий для разработки и проверки обновлений сайта фотографа ya_nastya16.<br><sub>`Dev-среда`</sub> | [GitHub](https://github.com/Bread11YT/ya_nastya16dev) |
-| **[Разработка и прототипы](https://github.com/Bread11YT/razrabotka)**<br><sub>`razrabotka`</sub> | 🌐 Сайты и Учёба | `HTML` | 3 | Рабочая песочница: папка «Мини сюжета» и ранние демки/эксперименты на HTML и Rust.<br><sub>`HTML + Rust прототипы`</sub> | [GitHub](https://github.com/Bread11YT/razrabotka) |
-| **[Archive](https://github.com/Bread11YT/Archive)**<br><sub>`Archive`</sub> | 🌐 Сайты и Учёба | `HTML` | 3 | Архив ранних разработок: демки, игры/приложения, Telegram-боты, моды для Minecraft, оформление репозиториев и сайты.<br><sub>`История ранних проектов`</sub> | [GitHub](https://github.com/Bread11YT/Archive) |
 
 </details>
 

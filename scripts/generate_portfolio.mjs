@@ -24,7 +24,7 @@ const CATEGORIES = [
     emoji: '📋',
     label: 'Все',
     title: 'Все проекты',
-    subtitle: 'Полный каталог открытых репозиториев Bread11YT',
+    subtitle: 'Отобранные ключевые и завершённые проекты Bread11YT',
     width: 112,
     file: '../README.md#portfolio',
     rootHref: '#portfolio',
@@ -45,8 +45,8 @@ const CATEGORIES = [
     anchor: 'telegram',
     emoji: '📱',
     label: 'Telegram',
-    title: 'Telegram Mini Apps и боты',
-    subtitle: 'Игры, мини-приложения и ассеты для Telegram',
+    title: 'Telegram Mini Apps',
+    subtitle: 'Игры и мини-приложения для Telegram',
     width: 136,
     file: 'telegram.md',
     rootHref: 'portfolio/telegram.md',
@@ -57,7 +57,7 @@ const CATEGORIES = [
     emoji: '🧩',
     label: 'Моды',
     title: 'Моды для игр',
-    subtitle: 'Brotato (Godot ModLoader), Minecraft и Roblox Studio',
+    subtitle: 'Brotato (Godot ModLoader) и Roblox Studio',
     width: 116,
     file: 'mods.md',
     rootHref: 'portfolio/mods.md',
@@ -78,8 +78,8 @@ const CATEGORIES = [
     anchor: 'web-study',
     emoji: '🌐',
     label: 'Сайты и Учёба',
-    title: 'Сайты, учёба, профиль и архив',
-    subtitle: 'Лендинги, институтские работы (ML/БД), профиль и ранние демки',
+    title: 'Сайты и учёба',
+    subtitle: 'Веб-проекты, лендинги и институтские работы (ML/БД)',
     width: 176,
     file: 'web-study.md',
     rootHref: 'portfolio/web-study.md',
@@ -155,49 +155,10 @@ const PROJECTS = [
       'Полноценный проект игры «Нервы и органы» на Godot 4 (GL Compatibility): сцены, скрипты автозагрузки GameData и SoundFX.',
     highlights: ['Godot 4.7', 'Собственный звук и данные'],
     url: 'https://github.com/Bread11YT/BIOTOWERAPP',
-    links: [],
-  },
-  {
-    name: 'biotower',
-    title: 'Нервы и органы (Web)',
-    category: 'games',
-    language: 'HTML',
-    stars: 3,
-    featured: false,
-    status: 'Веб-билд',
-    description: 'Браузерная версия игры «Нервы и органы» в одном файле index.html.',
-    highlights: ['Один index.html', 'Био-тематика'],
-    url: 'https://github.com/Bread11YT/biotower',
-    links: [],
-  },
-  {
-    name: 'bastion-game',
-    title: 'Bastion (Android)',
-    category: 'games',
-    language: 'Android APK',
-    stars: 3,
-    featured: false,
-    status: 'APK-билд',
-    description: 'Мобильная игра Bastion для Android с готовым установочным пакетом Bastion.apk в репозитории.',
-    highlights: ['Android', 'Готовый Bastion.apk'],
-    url: 'https://github.com/Bread11YT/bastion-game',
-    links: [],
-  },
-  {
-    name: 'cell-defense-android',
-    title: 'Cell Defense (Android)',
-    category: 'games',
-    language: 'Android APK',
-    stars: 3,
-    featured: false,
-    status: 'APK v0.1',
-    description: 'Мобильная игра в жанре defense для Android (в репозитории сборка cell-defense-androidv0.1.apk).',
-    highlights: ['Android', 'Tower / Cell Defense'],
-    url: 'https://github.com/Bread11YT/cell-defense-android',
-    links: [],
+    links: [{ label: 'Web-версия', url: 'https://github.com/Bread11YT/biotower' }],
   },
 
-  // 📱 Telegram Mini Apps (4)
+  // 📱 Telegram Mini Apps (1)
   {
     name: 'genome-arena-forTG',
     title: 'Геномная арена',
@@ -212,49 +173,8 @@ const PROJECTS = [
     url: 'https://github.com/Bread11YT/genome-arena-forTG',
     links: [{ label: 'Играть в Telegram', url: 'https://t.me/genomebreadbot/arena' }],
   },
-  {
-    name: 'towers-and-artifacts.tg',
-    title: 'Spire: башни и артефакты',
-    category: 'telegram',
-    language: 'HTML',
-    stars: 3,
-    featured: false,
-    status: 'В разработке',
-    description:
-      'Telegram Mini App игра «Spire: башни и артефакты» — совместный проект в одном index.html.',
-    highlights: ['Telegram Mini App', 'Соавторство'],
-    url: 'https://github.com/Bread11YT/towers-and-artifacts.tg',
-    links: [],
-  },
-  {
-    name: 'Zavod.tg',
-    title: 'Бесконечный завод',
-    category: 'telegram',
-    language: 'HTML',
-    stars: 3,
-    featured: false,
-    status: 'Прототип',
-    description: 'Telegram Mini App игра «Бесконечный завод» в одном HTML-файле.',
-    highlights: ['Telegram Mini App', 'Тайкун / Кликер'],
-    url: 'https://github.com/Bread11YT/Zavod.tg',
-    links: [],
-  },
-  {
-    name: 'casino-gifs',
-    title: 'Casino GIFs',
-    category: 'telegram',
-    language: 'GIF / Assets',
-    stars: 3,
-    featured: false,
-    status: 'Ассеты',
-    description:
-      'Набор GIF-анимаций рулетки (spin.gif, red.gif, black.gif, green.gif) для Telegram-ботов и игровых интерфейсов.',
-    highlights: ['4 GIF-анимации', 'Готово для ботов'],
-    url: 'https://github.com/Bread11YT/casino-gifs',
-    links: [],
-  },
 
-  // 🧩 Моды (3)
+  // 🧩 Моды (2)
   {
     name: 'Mods-for-Brotato',
     title: 'Mods for Brotato',
@@ -286,19 +206,6 @@ const PROJECTS = [
       'Модульная система Tower Defense для Roblox Studio: серверная логика волн и башен, клиентский HUD, магазин/хаб и кибер-освещение.',
     highlights: ['Roblox Lua', 'Client / Server архитектура'],
     url: 'https://github.com/Bread11YT/tower-defense-for-roblox',
-    links: [],
-  },
-  {
-    name: 'my-mods-for-minecraft',
-    title: 'My Mods for Minecraft',
-    category: 'mods',
-    language: 'Minecraft Mod',
-    stars: 3,
-    featured: false,
-    status: 'Моды',
-    description: 'Репозиторий с собственными модификациями для Minecraft (включая towerdefensemod).',
-    highlights: ['Minecraft', 'towerdefensemod'],
-    url: 'https://github.com/Bread11YT/my-mods-for-minecraft',
     links: [],
   },
 
@@ -349,7 +256,7 @@ const PROJECTS = [
   },
   {
     name: 'badges',
-    title: 'Бейджи для README (RU)',
+    title: 'Бейджи для README',
     category: 'tools',
     language: 'HTML',
     stars: 4,
@@ -359,20 +266,10 @@ const PROJECTS = [
       '287 готовых SVG-бейджей для GitHub README в едином стиле: с логотипом технологии или с монограммой из двух букв. Копирование кода в 1 клик.',
     highlights: ['287 SVG-бейджей', 'Без shields.io', 'GitHub Pages галерея'],
     url: 'https://github.com/Bread11YT/badges',
-    links: [{ label: 'Открыть галерею', url: 'https://bread11yt.github.io/badges/' }],
-  },
-  {
-    name: 'badges-English',
-    title: 'README Badges (EN)',
-    category: 'tools',
-    language: 'HTML',
-    stars: 3,
-    featured: false,
-    status: 'Онлайн-галерея',
-    description: 'Англоязычная версия коллекции и галереи из 287 SVG-бейджей для оформления README.',
-    highlights: ['English version', '287 SVG-бейджей'],
-    url: 'https://github.com/Bread11YT/badges-English',
-    links: [{ label: 'Open Gallery', url: 'https://bread11yt.github.io/badges-English/' }],
+    links: [
+      { label: 'Открыть галерею', url: 'https://bread11yt.github.io/badges/' },
+      { label: 'EN-версия', url: 'https://bread11yt.github.io/badges-English/' },
+    ],
   },
   {
     name: 'Calendari-GraV',
@@ -387,21 +284,8 @@ const PROJECTS = [
     url: 'https://github.com/Bread11YT/Calendari-GraV',
     links: [],
   },
-  {
-    name: 'ogonek',
-    title: 'Огонёк',
-    category: 'tools',
-    language: 'HTML',
-    stars: 3,
-    featured: false,
-    status: 'Веб-приложение',
-    description: 'Минималистичное веб-приложение «Огонёк» с кастомной SVG-графикой пламени.',
-    highlights: ['HTML + SVG анимация'],
-    url: 'https://github.com/Bread11YT/ogonek',
-    links: [],
-  },
 
-  // 🌐 Сайты, учёба, профиль и архив (8)
+  // 🌐 Сайты и учёба (3)
   {
     name: 'gym-site',
     title: 'DEMO — Сайт тренажёрного зала',
@@ -415,34 +299,6 @@ const PROJECTS = [
     highlights: ['Vanilla JS + CSS', 'Калькулятор 1ПМ/КБЖУ', 'GitHub Pages'],
     url: 'https://github.com/Bread11YT/gym-site',
     links: [{ label: 'Открыть сайт', url: 'https://bread11yt.github.io/gym-site/' }],
-  },
-  {
-    name: 'portfolio',
-    title: 'Портфолио проектов (этот репозиторий)',
-    category: 'web-study',
-    language: 'JavaScript',
-    stars: 1,
-    featured: false,
-    status: 'Актуально',
-    description:
-      'Отдельный репозиторий-навигатор по всем проектам Bread11YT: SVG-вкладки в README, отдельные страницы категорий, автогенератор на Node.js и интерактивная веб-версия.',
-    highlights: ['SVG-вкладки', 'Автогенератор Node.js', 'Веб-версия docs/'],
-    url: 'https://github.com/Bread11YT/portfolio',
-    links: [],
-  },
-  {
-    name: 'BREAD11YT',
-    title: 'GitHub-профиль и авто-статистика',
-    category: 'web-study',
-    language: 'Python',
-    stars: 3,
-    featured: false,
-    status: 'Автообновление',
-    description:
-      'Профильный репозиторий: кастомный баннер, SVG-заголовки, Python-генератор статистики через GitHub GraphQL API, GitHub Actions и это портфолио.',
-    highlights: ['Python + GraphQL', 'GitHub Actions', 'SVG-карточки'],
-    url: 'https://github.com/Bread11YT/BREAD11YT',
-    links: [],
   },
   {
     name: 'Institute',
@@ -470,47 +326,6 @@ const PROJECTS = [
       'Сайт-портфолио фотографа («Анастасия — фотограф в Чебоксарах») с тематическими фотогалереями и Python-скриптами оптимизации изображений.',
     highlights: ['Фотогалереи', 'optimize.py + make_list.py'],
     url: 'https://github.com/Bread11YT/ya_nastya16',
-    links: [],
-  },
-  {
-    name: 'ya_nastya16dev',
-    title: 'Сайт фотографа (Dev-ветка)',
-    category: 'web-study',
-    language: 'HTML',
-    stars: 3,
-    featured: false,
-    status: 'Dev-стенд',
-    description: 'Тестовый репозиторий для разработки и проверки обновлений сайта фотографа ya_nastya16.',
-    highlights: ['Dev-среда'],
-    url: 'https://github.com/Bread11YT/ya_nastya16dev',
-    links: [],
-  },
-  {
-    name: 'razrabotka',
-    title: 'Разработка и прототипы',
-    category: 'web-study',
-    language: 'HTML',
-    stars: 3,
-    featured: false,
-    status: 'Песочница',
-    description:
-      'Рабочая песочница: папка «Мини сюжета» и ранние демки/эксперименты на HTML и Rust.',
-    highlights: ['HTML + Rust прототипы'],
-    url: 'https://github.com/Bread11YT/razrabotka',
-    links: [],
-  },
-  {
-    name: 'Archive',
-    title: 'Archive',
-    category: 'web-study',
-    language: 'HTML',
-    stars: 3,
-    featured: false,
-    status: 'Архив',
-    description:
-      'Архив ранних разработок: демки, игры/приложения, Telegram-боты, моды для Minecraft, оформление репозиториев и сайты.',
-    highlights: ['История ранних проектов'],
-    url: 'https://github.com/Bread11YT/Archive',
     links: [],
   },
 ];
@@ -569,7 +384,7 @@ function generateOverviewSvg() {
   const h = 132;
   const totalStars = PROJECTS.reduce((acc, p) => acc + p.stars, 0);
   const cols = [
-    { num: PROJECTS.length, label: 'Всего проектов', sub: 'открытые репозитории' },
+    { num: PROJECTS.length, label: 'Проектов', sub: 'отобранная витрина' },
     { num: totalStars, label: 'Всего звёзд', sub: 'на GitHub' },
     { num: 5, label: 'Направлений', sub: 'игры · TG · моды · утилиты · веб' },
     { num: 'HTML / JS / Py', label: 'Основной фокус', sub: 'Godot · Java · TS · Lua' },
@@ -740,8 +555,7 @@ ${quickAnchorNav}
 [![GitHub Profile](https://img.shields.io/badge/GitHub-Bread11YT-3ddc84?style=for-the-badge&logo=github&logoColor=0d1117)](https://github.com/Bread11YT)
 [![Genome Arena](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/custom/genome-arena.svg)](https://t.me/genomebreadbot/arena?startapp=ref_1695921199)
 [![Tier List](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/custom/tier-list.svg)](https://github.com/Bread11YT/Tier-List-app)
-[![Minecraft Mods](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/custom/minecraft-mods.svg)](https://github.com/Bread11YT/my-mods-for-minecraft)
-[![Badges](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/custom/badges.svg)](https://bread11yt.github.io/badges-English/)
+[![Badges](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/custom/badges.svg)](https://bread11yt.github.io/badges/)
 
 </div>
 
@@ -936,7 +750,7 @@ function renderDocsHtml() {
         <img class="avatar" src="https://avatars.githubusercontent.com/u/342219416?v=4" alt="Bread11YT" />
         <div>
           <h1>Bread11YT — Портфолио</h1>
-          <p>Учусь, пробую, ломаю и чиню 🕹️ · Все ${PROJECTS.length} репозиториев с навигацией и вкладками</p>
+          <p>Учусь, пробую, ломаю и чиню 🕹️ · Отобранные ${PROJECTS.length} проектов с навигацией и вкладками</p>
         </div>
       </div>
       <div class="stats-row">

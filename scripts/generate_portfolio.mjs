@@ -98,13 +98,13 @@ const CATEGORIES = [
 ];
 
 const PROJECTS = [
-  // 🎮 Игры (6)
+  // 🎮 Игры (7)
   {
     name: 'AetherKin',
     title: 'AetherKin: Осколки Жизни',
     category: 'games',
     language: 'TypeScript',
-    stars: 4,
+    stars: 5,
     featured: true,
     status: 'Активный',
     description:
@@ -118,7 +118,7 @@ const PROJECTS = [
     title: 'Бесконечный тракт — Tower Defense',
     category: 'games',
     language: 'HTML',
-    stars: 5,
+    stars: 6,
     featured: true,
     status: 'Готов к игре',
     description:
@@ -132,7 +132,7 @@ const PROJECTS = [
     title: 'Оплот',
     category: 'games',
     language: 'HTML',
-    stars: 3,
+    stars: 4,
     featured: true,
     status: 'Демо в TG',
     description:
@@ -146,7 +146,7 @@ const PROJECTS = [
     title: 'Светлячок (v0.5)',
     category: 'games',
     language: 'HTML',
-    stars: 4,
+    stars: 5,
     featured: false,
     status: 'Сборка v0.5',
     description: 'Играбельная рогалик-сборка «Светлячок» целиком в одном автономном HTML-файле.',
@@ -159,7 +159,7 @@ const PROJECTS = [
     title: 'Нервы и органы (Godot 4)',
     category: 'games',
     language: 'GDScript',
-    stars: 4,
+    stars: 5,
     featured: false,
     status: 'Движок Godot',
     description:
@@ -173,7 +173,7 @@ const PROJECTS = [
     title: 'Глубина: Влажный Нуар (Sluice-Zero)',
     category: 'games',
     language: 'JavaScript',
-    stars: 2,
+    stars: 3,
     featured: false,
     status: 'Прототип',
     description:
@@ -182,19 +182,33 @@ const PROJECTS = [
     url: 'https://github.com/Bread11YT/Sluice-Zero',
     links: [],
   },
+  {
+    name: 'RNG-Tower-Defense',
+    title: 'Цитадель Судьбы — RNG Tower Defense',
+    category: 'games',
+    language: 'HTML',
+    stars: 2,
+    featured: false,
+    status: 'Играбельно',
+    description:
+      'Средневековая браузерная RNG Tower Defense в одном HTML-файле: призыв башен через гачу с пити-системой, эликсиры, реликвии, печати билдов, вознесение и квесты.',
+    highlights: ['Один index.html', 'Гача + пити-система', 'Реликвии и вознесение'],
+    url: 'https://github.com/Bread11YT/RNG-Tower-Defense',
+    links: [],
+  },
 
   // 📱 Telegram Mini Apps (1)
   {
     name: 'genome-arena-forTG',
     title: 'Геномная арена',
     category: 'telegram',
-    language: 'HTML',
-    stars: 7,
+    language: 'JavaScript',
+    stars: 8,
     featured: true,
     status: 'Запущено',
     description:
-      'Пошаговая игра про мутантов в Telegram: скрещивай бойцов, собирай команду из трёх, побеждай боссов и друзей. Бэкенд на Cloudflare Workers + D1.',
-    highlights: ['Telegram Mini App', 'Cloudflare Workers + D1', 'PvP и боссы'],
+      'Тактическая карточная арена мутантов для Telegram Mini App и браузера: 5 генов, 25 видов существ, кампания, дуэли, рейд «Стая» и бэкенд на Cloudflare Workers + D1.',
+    highlights: ['Telegram Mini App', 'Cloudflare Workers + D1', '25 видов и рейд «Стая»'],
     url: 'https://github.com/Bread11YT/genome-arena-forTG',
     links: [{ label: 'Играть в Telegram', url: 'https://t.me/genomebreadbot/arena' }],
   },
@@ -205,11 +219,11 @@ const PROJECTS = [
     title: 'Mods for Brotato',
     category: 'mods',
     language: 'GDScript',
-    stars: 2,
+    stars: 3,
     featured: true,
     status: 'Steam Workshop',
     description:
-      'Коллекция модов для Brotato (BreadPack, Bread Crust и др.): новые персонажи, предметы, оружие, переводы RU/EN и скрипты сборки под Godot ModLoader.',
+      'Коллекция модов для Brotato (BreadPack, JjkPack, SuperShotgun, OdmGear и др.): новые персонажи, предметы, оружие, переводы RU/EN и скрипты сборки под Godot ModLoader.',
     highlights: ['Godot ModLoader', 'Переводы RU/EN', 'Steam Workshop'],
     url: 'https://github.com/Bread11YT/Mods-for-Brotato',
     links: [
@@ -224,7 +238,7 @@ const PROJECTS = [
     title: 'Tower Defense for Roblox',
     category: 'mods',
     language: 'Lua',
-    stars: 4,
+    stars: 5,
     featured: false,
     status: 'Скрипты',
     description:
@@ -238,7 +252,7 @@ const PROJECTS = [
     title: 'Mods for R.E.P.O.',
     category: 'mods',
     language: 'C#',
-    stars: 2,
+    stars: 3,
     featured: false,
     status: 'WIP',
     description:
@@ -250,17 +264,17 @@ const PROJECTS = [
 
   // 🛠️ Приложения и утилиты (8)
   {
-    name: 'Roxy',
-    title: 'Roxy — 2D-помощник для рабочего стола',
+    name: 'Roxy-dev',
+    title: 'Roxy — 2D/3D-помощник для рабочего стола',
     category: 'tools',
     language: 'Python',
-    stars: 3,
+    stars: 4,
     featured: true,
     status: 'Десктоп-приложение',
     description:
-      'Живой 2D-персонаж в стиле Neo Patisserie поверх окон Windows (60 FPS): слежение за курсором, физика хвостиков, эмоции, таймеры/напоминания и заметки в трее.',
-    highlights: ['Python + PySide6', '60 FPS 2D-риг', 'Таймеры и заметки'],
-    url: 'https://github.com/Bread11YT/Roxy',
+      'Живой 2D/3D-персонаж (OpenGL) в стиле Neo Patisserie поверх окон Windows (60 FPS): выбор 2D или 3D перед стартом, слежение за курсором, интерактивные зоны, таймеры и заметки в трее.',
+    highlights: ['Python + PySide6 / 3D', '60 FPS + физика', 'Таймеры и заметки'],
+    url: 'https://github.com/Bread11YT/Roxy-dev',
     links: [],
   },
   {
@@ -268,7 +282,7 @@ const PROJECTS = [
     title: 'Biznotes',
     category: 'tools',
     language: 'Java',
-    stars: 2,
+    stars: 3,
     featured: true,
     status: 'Релиз / Активный',
     description:
@@ -282,7 +296,7 @@ const PROJECTS = [
     title: 'Тир-лист (Web + Android)',
     category: 'tools',
     language: 'HTML',
-    stars: 7,
+    stars: 8,
     featured: true,
     status: 'Релиз + APK',
     description:
@@ -298,7 +312,7 @@ const PROJECTS = [
     title: 'Бейджи для README',
     category: 'tools',
     language: 'HTML',
-    stars: 5,
+    stars: 6,
     featured: true,
     status: 'Онлайн-галерея',
     description:
@@ -315,7 +329,7 @@ const PROJECTS = [
     title: 'Календарь с заметками',
     category: 'tools',
     language: 'HTML',
-    stars: 4,
+    stars: 5,
     featured: false,
     status: 'Готов',
     description: 'Лёгкий локальный календарь с заметками в одном HTML-файле без сервера.',
@@ -328,7 +342,7 @@ const PROJECTS = [
     title: 'Лист персонажа D&D',
     category: 'tools',
     language: 'JavaScript',
-    stars: 2,
+    stars: 3,
     featured: false,
     status: 'GitHub Pages',
     description:
@@ -344,7 +358,7 @@ const PROJECTS = [
     title: 'Roll for Lucorik — 3D Кубики D&D',
     category: 'tools',
     language: 'JavaScript',
-    stars: 2,
+    stars: 3,
     featured: true,
     status: 'GitHub Pages',
     description:
@@ -360,7 +374,7 @@ const PROJECTS = [
     title: 'D&D Гекс-Стол',
     category: 'tools',
     language: 'JavaScript',
-    stars: 2,
+    stars: 3,
     featured: true,
     status: 'GitHub Pages',
     description:
@@ -376,7 +390,7 @@ const PROJECTS = [
     title: 'DEMO — Сайт тренажёрного зала',
     category: 'web-study',
     language: 'JavaScript',
-    stars: 2,
+    stars: 3,
     featured: true,
     status: 'GitHub Pages',
     description:
@@ -390,7 +404,7 @@ const PROJECTS = [
     title: 'Учебные материалы (3 семестр)',
     category: 'web-study',
     language: 'Jupyter Notebook',
-    stars: 4,
+    stars: 5,
     featured: false,
     status: 'Учёба',
     description:
@@ -404,7 +418,7 @@ const PROJECTS = [
     title: 'Сайт фотографа (Чебоксары)',
     category: 'web-study',
     language: 'HTML',
-    stars: 4,
+    stars: 5,
     featured: false,
     status: 'Продакшн',
     description:
@@ -420,7 +434,7 @@ const PROJECTS = [
     title: 'Огонёк',
     category: 'lab',
     language: 'HTML',
-    stars: 4,
+    stars: 5,
     featured: false,
     status: 'GitHub Pages',
     description:
@@ -434,7 +448,7 @@ const PROJECTS = [
     title: 'GitHub-профиль и авто-статистика',
     category: 'lab',
     language: 'Python',
-    stars: 4,
+    stars: 5,
     featured: false,
     status: 'Автообновление',
     description:
@@ -448,7 +462,7 @@ const PROJECTS = [
     title: 'Портфолио проектов (этот репозиторий)',
     category: 'lab',
     language: 'JavaScript',
-    stars: 2,
+    stars: 3,
     featured: false,
     status: 'Актуально',
     description:
@@ -462,7 +476,7 @@ const PROJECTS = [
     title: 'Нервы и органы (Web)',
     category: 'lab',
     language: 'HTML',
-    stars: 4,
+    stars: 5,
     featured: false,
     status: 'Веб-билд',
     description: 'Браузерная версия игры «Нервы и органы» в одном файле index.html.',
@@ -475,7 +489,7 @@ const PROJECTS = [
     title: 'Bastion (Android)',
     category: 'lab',
     language: 'Android APK',
-    stars: 3,
+    stars: 4,
     featured: false,
     status: 'APK-билд',
     description: 'Мобильная игра Bastion для Android с готовым установочным пакетом Bastion.apk в репозитории.',
@@ -488,7 +502,7 @@ const PROJECTS = [
     title: 'Cell Defense (Android)',
     category: 'lab',
     language: 'Android APK',
-    stars: 3,
+    stars: 4,
     featured: false,
     status: 'APK v0.1',
     description: 'Мобильная игра в жанре defense для Android (в репозитории сборка cell-defense-androidv0.1.apk).',
@@ -501,7 +515,7 @@ const PROJECTS = [
     title: 'Spire: башни и артефакты',
     category: 'lab',
     language: 'HTML',
-    stars: 3,
+    stars: 4,
     featured: false,
     status: 'Прототип',
     description:
@@ -515,7 +529,7 @@ const PROJECTS = [
     title: 'Бесконечный завод',
     category: 'lab',
     language: 'HTML',
-    stars: 4,
+    stars: 5,
     featured: false,
     status: 'Прототип',
     description: 'Telegram Mini App прототип «Бесконечный завод» в одном HTML-файле.',
@@ -528,7 +542,7 @@ const PROJECTS = [
     title: 'Casino GIFs',
     category: 'lab',
     language: 'GIF / Assets',
-    stars: 4,
+    stars: 5,
     featured: false,
     status: 'Ассеты',
     description:
@@ -542,7 +556,7 @@ const PROJECTS = [
     title: 'My Mods for Minecraft',
     category: 'lab',
     language: 'Minecraft Mod',
-    stars: 3,
+    stars: 4,
     featured: false,
     status: 'Моды',
     description: 'Репозиторий с собственными модификациями для Minecraft (включая towerdefensemod).',
@@ -555,7 +569,7 @@ const PROJECTS = [
     title: 'README Badges (EN)',
     category: 'lab',
     language: 'HTML',
-    stars: 4,
+    stars: 5,
     featured: false,
     status: 'Онлайн-галерея',
     description: 'Англоязычная версия коллекции и галереи из 287 SVG-бейджей для оформления README.',
@@ -568,7 +582,7 @@ const PROJECTS = [
     title: 'Сайт фотографа (Dev-ветка)',
     category: 'lab',
     language: 'HTML',
-    stars: 4,
+    stars: 5,
     featured: false,
     status: 'Dev-стенд',
     description: 'Тестовый репозиторий для разработки и проверки обновлений сайта фотографа ya_nastya16.',
@@ -581,7 +595,7 @@ const PROJECTS = [
     title: 'Разработка и прототипы',
     category: 'lab',
     language: 'HTML',
-    stars: 4,
+    stars: 5,
     featured: false,
     status: 'Песочница',
     description:
@@ -595,7 +609,7 @@ const PROJECTS = [
     title: 'Archive',
     category: 'lab',
     language: 'HTML',
-    stars: 4,
+    stars: 5,
     featured: false,
     status: 'Архив',
     description:

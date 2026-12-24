@@ -2,10 +2,10 @@
   <rect x=".5" y=".5" width="799" height="131" rx="10" fill="#0d1117" stroke="#1f3a2b"/>
   <text x="20" y="28" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="15" font-weight="700" fill="#3ddc84">🗂️ Навигатор портфолио — Bread11YT</text>
   <text x="780" y="28" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12" fill="#7d8f86">Нажми на любую вкладку ниже для перехода</text>
-  <text x="100" y="66" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="30" font-weight="700" fill="#3ddc84">35</text>
+  <text x="100" y="66" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="30" font-weight="700" fill="#3ddc84">36</text>
   <text x="100" y="92" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13" font-weight="600" fill="#c9d1d9">Проектов</text>
   <text x="100" y="110" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="11" fill="#7d8f86">открытые репозитории</text>
-  <line x1="195" y1="36" x2="195" y2="112" stroke="#1f3a2b"/><text x="290" y="66" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="30" font-weight="700" fill="#3ddc84">124</text>
+  <line x1="195" y1="36" x2="195" y2="112" stroke="#1f3a2b"/><text x="290" y="66" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="30" font-weight="700" fill="#3ddc84">161</text>
   <text x="290" y="92" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13" font-weight="600" fill="#c9d1d9">Всего звёзд</text>
   <text x="290" y="110" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="11" fill="#7d8f86">на GitHub</text>
   <line x1="385" y1="36" x2="385" y2="112" stroke="#1f3a2b"/><text x="480" y="66" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="30" font-weight="700" fill="#3ddc84">6</text>
